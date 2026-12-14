@@ -1,111 +1,33 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Kunal&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Ai%20and%20Iot&descSize=18&descAlignY=55&textBg=false"/>
+# Hey, I’m Kunal 👋
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=kaihiwarati">
-    <img src="https://komarev.com/ghpvc/?username=kaihiwarati&label=Profile%20views&color=00FFFF&style=flat-square" alt="kaihiwarati's profile views" />
-  </a>
-</p>
+I build chatbots for the web and Telegram. In [Chatting-web](https://github.com/kaihiwarati/Chatting-web), you can try the same question with two very different bot personalities.
 
-<img src="https://i.pinimg.com/originals/eb/7f/0c/eb7f0ccf927c93aeedbb3cf100d6fd29.gif" alt="Banner" width="100%" />
+I’m learning **Java** and exploring how to bring **AI** into **IoT and robotics** projects.
 
-## 📌 About Me
-- ✨ Creating bugs since 2005
-- 📚 Currently learning Java
-- 🎯 Goals: AI Specialist & Robotics
-- 🎲 Fun fact: I am Delusional (but that's how dreams come true!)
+[Email](mailto:benteenyson3@gmail.com) · [Telegram](https://t.me/Kaihiwarati) · [Discord](https://discord.com/users/771289889362411520) · [Instagram](https://instagram.com/i.kaihiwarati)
 
+## Selected projects
 
-## 🧠 My Focus Areas
-- AI/ML Reseach
-- Iot and Robotics
-- Web Development
+| Project | What it does |
+| :--- | :--- |
+| [Chatting-web](https://github.com/kaihiwarati/Chatting-web) | Lets you chat with a sweet or rude personality in the browser. Built with Node.js and Express. |
+| [tg_mgmt_bot](https://github.com/kaihiwarati/tg_mgmt_bot) | A Telegram management bot built with Python, Telethon and PyTgCalls. |
+| [ChatClash](https://github.com/kaihiwarati/chatclash) | Tracked daily and all-time activity across Telegram groups, with group and global leaderboards. The bot is offline. |
 
+## My toolkit
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/kaihiwarati">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=kaihiwarati&cache_seconds=7200&layout=compact&theme=monokai&border_radius=10" alt="kaihiwarati's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=kaihiwarati&theme=monokai&hide_border=true&cache_seconds=86400" alt="kaihiwarati's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=kaihiwarati&theme=monokai&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kunal's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=kaihiwarati&theme=monokai&radius=10" alt="kaihiwarati's Activity Graph" />
-</p>
+- **Languages** · JavaScript, Python, Java
+- **Web** · React, HTML, CSS, Node.js, Express
+- **Data and infrastructure** · PostgreSQL, MySQL, Docker, Google Cloud
+- **Development** · Git, VS Code
 
+<details>
+<summary>GitHub activity</summary>
 
-## 🛠️ Languages & Tools
+![Kunal’s contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=kaihiwarati&theme=monokai&radius=10)
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" />
+</details>
 
-</p>
+---
 
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />
-
-</p>
-
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />
-
-</p>
-
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />
-
-</p>
-
-<h3 align="center">DevOps & Cloud</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />
-
-</p>
-
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />
-
-</p>
-
-<p align="center">
-  <a href="https://github.com/kaihiwarati">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kaihiwarati&langs_count=8&layout=compact&theme=monokai&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
-
-<h2 align="left">📬 Connect With Me</h2>
-
-###
-
-<div align="left">
-  <a href="mailto:benteenyson3@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo" />
-  </a>
-  <a href="https://t.me/Kaihiwarati">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=26A5E4&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="telegram logo" />
-  </a>
-  <a href="https://discord.com/users/771289889362411520">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord logo" />
-  </a>
-  <a href="https://instagram.com/i.kaihiwarati">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
-</div>
+*Creating bugs since 2005.* 🐛
